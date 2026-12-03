@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: rgb(164, 224, 239);
+        }
+
+        /* Element Selector */
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Class Selector */
+        .form {
+            background-color: white;
+            width: 500px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* Element Selector */
+        input, select, textarea {
+            margin: 5px;
+            padding: 5px;
+        }
+
+        /* ID Selector */
+        #submit {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Hover Selector */
+        #submit:hover {
+            background-color: green;
+        }
+
+        /* Group Selector */
+        label, legend {
+            color: darkblue;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 1px solid gray;
+        }
+
+        /* Focus Selector */
+        input:focus {
+            background-color: lightyellow;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <div class="form">
+
+        <form>
+
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label>Full Name:</label><br>
+                <input type="text" name="fullname"
+                placeholder="Enter Full Name" required>
+                <br><br>
+
+                <label>Username:</label><br>
+                <input type="text" name="username"
+                placeholder="Enter Username" required>
+                <br><br>
+
+                <label>Phone Number:</label><br>
+                <input type="tel" name="phone"
+                placeholder="Enter Phone Number" required>
+                <br><br>
+
+                <label>Email Address:</label><br>
+                <input type="email" name="email"
+                placeholder="Enter Email" required>
+                <br><br>
+
+                <label>Password:</label><br>
+                <input type="password" name="password"
+                placeholder="Enter Password" required>
+                <br><br>
+
+                <label>Confirm Password:</label><br>
+                <input type="password" name="confirm"
+                placeholder="Confirm Password" required>
+                <br><br>
+
+                <label>Date of Birth:</label><br>
+                <input type="date" name="dob">
+                <br><br>
+
+                <label>Address:</label><br>
+                <textarea name="address" rows="3" cols="30"
+                placeholder="Enter Address"></textarea>
+                <br><br>
+
+                <label>Gender:</label><br>
+
+                <input type="radio" name="gender" value="Male">
+                Male
+
+                <input type="radio" name="gender" value="Female">
+                Female
+
+                <input type="radio" name="gender" value="Other">
+                Other
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Technical Skills</legend>
+
+                <input type="checkbox" name="skills" value="HTML">
+                HTML
+
+                <input type="checkbox" name="skills" value="CSS">
+                CSS
+
+                <input type="checkbox" name="skills" value="JavaScript">
+                JavaScript
+                <br>
+
+                <input type="checkbox" name="skills" value="Java">
+                Java
+
+                <input type="checkbox" name="skills" value="Python">
+                Python
+
+                <input type="checkbox" name="skills" value="C#">
+                C#
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Education Details</legend>
+
+                <label>Select State:</label><br>
+
+                <select name="state">
+                    <option>Select State</option>
+                    <option>Andhra Pradesh</option>
+                    <option>Telangana</option>
+                    <option>Karnataka</option>
+                    <option>Tamil Nadu</option>
+                </select>
+
+                <br><br>
+
+                <label>Select Course:</label><br>
+
+                <select name="course">
+                    <option>Select Course</option>
+                    <option>B.Tech</option>
+                    <option>B.Sc</option>
+                    <option>BCA</option>
+                    <option>MCA</option>
+                    <option>MBA</option>
+                </select>
+
+                <br><br>
+
+                <label>Qualification:</label><br>
+
+                <select name="qualification">
+                    <option>Select Qualification</option>
+                    <option>10th</option>
+                    <option>Intermediate</option>
+                    <option>Diploma</option>
+                    <option>Degree</option>
+                    <option>Post Graduation</option>
+                </select>
+
+            </fieldset>
+
+            <br>
+
+            <center>
+                <button type="submit" id="submit">
+                    Submit
+                </button>
+
+                <button type="reset">
+                    Reset
+                </button>
+            </center>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
