@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Information</title>
+
+    <style>
+        /* 1. Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* 2. Element Selector */
+        p {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        /* 3. ID Selector */
+        #main-heading {
+            color: white;
+            background-color: #234e70;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* 4. Class Selector */
+        .highlight {
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        /* 5. Grouping Selector */
+        h1, p {
+            margin-bottom: 15px;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            font-size: 16px;
+        }
+
+        /* 7. Child Selector */
+        div > p {
+            background-color: #eef6ff;
+            padding: 8px;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: green;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            font-style: italic;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid #234e70;
+            padding: 10px;
+            width: 100%;
+        }
+
+        /* 11. Pseudo-class :hover */
+        button:hover {
+            background-color: darkgreen;
+            color: white;
+        }
+
+        /* 12. Pseudo-class :focus */
+        input:focus {
+            outline: 3px solid lightblue;
+        }
+
+        /* 13. :first-child */
+        li:first-child {
+            color: red;
+        }
+
+        /* 14. :last-child */
+        li:last-child {
+            color: green;
+        }
+
+        /* 15. :nth-child() */
+        li:nth-child(2) {
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* 16. ::first-letter */
+        .description::first-letter {
+            font-size: 30px;
+            color: red;
+            font-weight: bold;
+        }
+
+        /* 17. ::first-line */
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        /* 18. ::before */
+        .course-list::before {
+            content: "Available Courses: ";
+            color: purple;
+            font-weight: bold;
+        }
+
+        /* 19. ::after */
+        .course-list::after {
+            content: " - Choose your course!";
+            color: orange;
+            font-weight: bold;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 800px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 8px 0 15px;
+        }
+
+        button {
+            background-color: #234e70;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Course Heading -->
+    <h1 id="main-heading">Course Information Portal</h1>
+
+    <!-- Course Description -->
+    <h2>About Our Courses</h2>
+
+    <p class="description">
+        Our courses help students develop technical skills.
+        Learn programming, web development, and database management.
+    </p>
+
+    <div>
+        <p>
+            We provide practical training and hands-on experience
+            for students to improve their knowledge.
+        </p>
+    </div>
+
+    <p class="highlight">
+        Admissions are now open for all students!
+    </p>
+
+    <!-- Course List -->
+    <h2>Course List</h2>
+
+    <p class="course-list">Select from the following courses</p>
+
+    <ul>
+        <li>Web Development</li>
+        <li>Python Programming</li>
+        <li>Artificial Intelligence</li>
+        <li>Database Management</li>
+        <li>Machine Learning</li>
+    </ul>
+
+    <!-- Student Details -->
+    <h2>Student Details</h2>
+
+    <p>Enter your details to register for a course.</p>
+
+    <form>
+        <label>Student Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br>
+
+        <label>Email:</label><br>
+        <input type="email" placeholder="Enter your email"><br>
+
+        <label>Roll Number:</label><br>
+        <input type="text" placeholder="Enter roll number"><br>
+
+        <label>Select Course:</label><br>
+        <select>
+            <option>Web Development</option>
+            <option>Python Programming</option>
+            <option>Artificial Intelligence</option>
+            <option>Machine Learning</option>
+        </select><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <!-- Links -->
+    <h2>Useful Links</h2>
+
+    <p>
+        Visit
+        <a href="https://www.w3schools.com/css/" target="_blank">
+            CSS Tutorials
+        </a>
+        to learn more about CSS.
+    </p>
+
+</div>
+
+</body>
+</html>
