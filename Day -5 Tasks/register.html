@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Student Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/register.js" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="brand-panel" onmouseover="showBrandHint()" onmouseout="hideBrandHint()">
+      <a class="brand" href="register.html"><span class="brand-mark">S</span> Student<span>Portal</span></a>
+      <div class="brand-copy">
+        <p class="eyebrow">YOUR LEARNING SPACE</p>
+        <h1>One account.<br><span>More possibilities.</span></h1>
+        <p>Create your account to access your personal student dashboard.</p>
+        <p class="mouse-hint" id="brandHint" aria-live="polite">A simple space to get started.</p>
+      </div>
+      <div class="brand-orbit orbit-one"></div><div class="brand-orbit orbit-two"></div>
+      <p class="brand-foot">Student Information Portal · JavaScript Practical</p>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>Create your account</h2>
+        <p class="form-subtitle">Enter your details to register for the student portal.</p>
+
+        <div id="message" class="message" role="alert" aria-live="polite"></div>
+
+        <form id="registerForm" novalidate>
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="e.g. Nivas Arimilli" autocomplete="name" required>
+            <small class="field-error" id="fullNameError"></small>
+          </div>
+          <div class="field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" placeholder="Choose a username" autocomplete="username" required>
+            <small class="field-error" id="usernameError"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            <small class="field-error" id="emailError"></small>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input id="password" name="password" type="password" placeholder="At least 6 characters" autocomplete="new-password" required>
+              <button class="text-button" type="button" id="togglePassword" aria-label="Show password">Show</button>
+            </div>
+            <small class="field-error" id="passwordError"></small>
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirm password</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Enter password again" autocomplete="new-password" required>
+            <small class="field-error" id="confirmPasswordError"></small>
+          </div>
+          <button class="primary-button" type="submit">Create account <span>→</span></button>
+        </form>
+        <p class="switch-copy">Already registered? <a href="login.html">Sign in</a></p>
+        <p class="security-note">Learning demo only. Do not use a real password.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

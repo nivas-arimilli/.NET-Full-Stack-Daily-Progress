@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Student Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/home.js" defer></script>
+</head>
+<body class="home-body">
+  <header class="topbar">
+    <a class="brand dark-brand" href="home.html"><span class="brand-mark">S</span> Student<span>Portal</span></a>
+    <div class="topbar-actions">
+      <span class="signed-in"><span class="online-dot"></span> Signed in</span>
+      <button class="logout-button" id="logoutButton" type="button">Log out ↗</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="welcome-card">
+      <div>
+        <p class="eyebrow">STUDENT DASHBOARD</p>
+        <h1 id="welcomeHeading">Welcome!</h1>
+        <p class="welcome-copy">You're signed in. Here are the account details associated with this session.</p>
+      </div>
+      <div class="welcome-symbol">S</div>
+    </section>
+
+    <section class="profile-grid">
+      <article class="info-card">
+        <div class="card-icon">◎</div>
+        <p class="eyebrow">PROFILE INFORMATION</p>
+        <h2>Your account</h2>
+        <dl class="profile-list">
+          <div><dt>Full name</dt><dd id="profileName">—</dd></div>
+          <div><dt>Username</dt><dd id="profileUsername">—</dd></div>
+          <div><dt>Email address</dt><dd id="profileEmail">—</dd></div>
+        </dl>
+      </article>
+      <article class="info-card concept-card">
+        <div class="card-icon">⌘</div>
+        <p class="eyebrow">JAVASCRIPT CONCEPTS</p>
+        <h2>Browser storage</h2>
+        <div class="storage-row"><span class="storage-indicator local"></span><div><strong>Local Storage</strong><p>Stores the registered account in this browser.</p></div></div>
+        <div class="storage-row"><span class="storage-indicator session"></span><div><strong>Session Storage</strong><p>Stores the active login for this tab session.</p></div></div>
+      </article>
+    </section>
+
+    <section class="storage-lab">
+      <div class="lab-heading">
+        <div><p class="eyebrow">PRACTICAL DEMONSTRATION</p><h2>Storage methods</h2></div>
+        <span class="demo-label">Optional demo controls</span>
+      </div>
+      <p class="lab-description">Use these controls to demonstrate storage methods. Clearing Local Storage removes the registered account and you will need to register again.</p>
+      <div class="lab-actions">
+        <button class="secondary-button" id="readStorage" type="button">getItem() · Read account</button>
+        <button class="secondary-button" id="removeAccount" type="button">removeItem() · Remove account</button>
+        <button class="danger-button" id="clearLocal" type="button">clear() · Clear local storage</button>
+      </div>
+      <p id="storageMessage" class="storage-message" aria-live="polite"></p>
+    </section>
+    <p class="dashboard-foot">Student Portal · Built with HTML, CSS and Vanilla JavaScript</p>
+  </main>
+</body>
+</html>

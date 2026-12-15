@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | Student Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="brand-panel">
+      <a class="brand" href="login.html"><span class="brand-mark">S</span> Student<span>Portal</span></a>
+      <div class="brand-copy">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Your progress.<br><span>Your space.</span></h1>
+        <p>Sign in to continue to your personalized student dashboard.</p>
+        <div class="feature-line"><span class="feature-dot"></span> A focused space for your learning journey</div>
+      </div>
+      <div class="brand-orbit orbit-one"></div><div class="brand-orbit orbit-two"></div>
+      <p class="brand-foot">Student Information Portal · JavaScript Practical</p>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap login-wrap">
+        <p class="eyebrow">ACCOUNT ACCESS</p>
+        <h2>Welcome back</h2>
+        <p class="form-subtitle">Enter your username and password to sign in.</p>
+
+        <div id="message" class="message" role="alert" aria-live="polite"></div>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" placeholder="Enter your username" autocomplete="username" required>
+            <small class="field-error" id="usernameError"></small>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+              <button class="text-button" type="button" id="togglePassword">Show</button>
+            </div>
+            <small class="field-error" id="passwordError"></small>
+          </div>
+          <button class="primary-button" type="submit">Sign in <span>→</span></button>
+        </form>
+        <p class="switch-copy">Don't have an account? <a href="register.html">Create one</a></p>
+        <p class="security-note">Registration data is stored in this browser for this practical.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
