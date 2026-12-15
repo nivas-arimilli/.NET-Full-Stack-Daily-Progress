@@ -1,0 +1,10 @@
+.hero { width: min(760px, 100%); text-align: center; }
+.eyebrow { color: #168b80; font-size: .78rem; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 14px 0; color: #14213d; font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.1; }
+h1 span { color: #168b80; }
+.intro { max-width: 620px; margin: 0 auto 34px; color: #596579; font-size: 1.08rem; line-height: 1.8; }
+.info-card { display: flex; gap: 20px; align-items: flex-start; padding: 28px; text-align: left; background: white; border: 1px solid #e5ebf2; border-radius: 18px; box-shadow: 0 14px 40px #14213d12; }
+.icon { flex: 0 0 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: #dff8f3; color: #087c70; font-size: 1.5rem; font-weight: 900; }
+h2 { margin: 0 0 8px; color: #14213d; }
+.info-card p { margin: 0; color: #596579; line-height: 1.7; }
+@media (max-width: 520px) { .info-card { padding: 20px; flex-direction: column; } }

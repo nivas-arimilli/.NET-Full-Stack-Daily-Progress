@@ -1,0 +1,19 @@
+.site-header {
+  min-height: 72px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #14213d;
+  color: white;
+}
+.brand { color: white; font-size: 1.45rem; font-weight: 800; text-decoration: none; letter-spacing: -.5px; }
+.brand span { color: #65d6c4; }
+nav { display: flex; gap: 28px; }
+nav a { color: #eaf1ff; text-decoration: none; font-weight: 600; }
+nav a:hover { color: #65d6c4; }
+@media (max-width: 520px) {
+  .site-header { padding: 18px 5%; flex-direction: column; }
+  nav { gap: 18px; }
+}
