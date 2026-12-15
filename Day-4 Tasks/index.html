@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript fundamentals practical: Student Information Management Application">
+  <title>Student Information Management | JavaScript Fundamentals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">JAVASCRIPT FUNDAMENTALS · PRACTICAL TASK</p>
+      <h1>Student Information <span>Management</span></h1>
+      <p class="subtitle">An interactive demonstration of JavaScript variables, hoisting, data types and array methods.</p>
+      <a class="hero-button" href="#student-info">Explore the application ↓</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro-grid" id="student-info">
+      <article class="panel student-card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 · STUDENT PROFILE</p>
+            <h2>Student Information</h2>
+          </div>
+          <span class="status">Sample data</span>
+        </div>
+        <div class="student-details" id="studentDetails"></div>
+      </article>
+
+      <article class="panel">
+        <p class="eyebrow">02 · QUICK SUMMARY</p>
+        <h2>Array overview</h2>
+        <div class="stats-grid">
+          <div class="stat"><strong id="studentCount">0</strong><span>Students</span></div>
+          <div class="stat"><strong id="firstStudent">—</strong><span>First student</span></div>
+          <div class="stat"><strong id="lastStudent">—</strong><span>Last student</span></div>
+        </div>
+        <p class="hint">Open the browser developer console (F12 → Console) to see each JavaScript concept demonstrated.</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">03 · LIVE ARRAY DEMO</p>
+          <h2>Student directory</h2>
+        </div>
+        <span class="status">Interactive</span>
+      </div>
+      <div class="add-student">
+        <label for="newStudent">Add a student name</label>
+        <div class="input-row">
+          <input id="newStudent" type="text" placeholder="Enter student name">
+          <button id="addStudentBtn" type="button">Add student</button>
+        </div>
+      </div>
+      <ul class="student-list" id="studentList"></ul>
+      <p class="hint">Use the button to add a name. The list and student count update immediately.</p>
+    </section>
+
+    <section class="panel">
+      <p class="eyebrow">04 · CONCEPT CHECKLIST</p>
+      <h2>JavaScript topics demonstrated</h2>
+      <div class="topic-grid">
+        <div class="topic"><span>01</span><div><strong>Tokens</strong><p>Identifiers, keywords, literals, operators, separators and comments.</p></div></div>
+        <div class="topic"><span>02</span><div><strong>Variables</strong><p>var, let, const, reassignment and redeclaration.</p></div></div>
+        <div class="topic"><span>03</span><div><strong>Hoisting</strong><p>var, let and const behavior in separate examples.</p></div></div>
+        <div class="topic"><span>04</span><div><strong>Data types</strong><p>Number, String, Boolean, Undefined, Null, BigInt, Symbol and Object.</p></div></div>
+        <div class="topic"><span>05</span><div><strong>Array methods</strong><p>Sixteen built-in methods with before-and-after console output.</p></div></div>
+        <div class="topic"><span>06</span><div><strong>DOM interaction</strong><p>Display student details and add names using plain JavaScript.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Student Information Management Application · Built with HTML, CSS and Vanilla JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
