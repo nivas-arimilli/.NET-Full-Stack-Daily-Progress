@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nivas Arimilli | Backend Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#profile" class="logo">Nivas<span class="logo-dot">.</span>dev</a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon" aria-label="Toggle menu">&#9776;</label>
+
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#profile" class="nav-link">Profile</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 2. PROFILE -->
+    <section id="profile" class="profile-section">
+      <div class="profile-container">
+        <img src="avatar.svg" alt="Nivas Arimilli profile picture" class="profile-image">
+        <div class="profile-text">
+          <p class="profile-greeting">Hello, I'm</p>
+          <h1 class="profile-name">Nivas Arimilli</h1>
+          <h2 class="profile-role">Backend Developer | Fresher</h2>
+          <p class="profile-bio">
+            Motivated backend developer with experience in <strong>Node.js, Express.js, PHP and Spring Boot</strong>
+            building RESTful APIs and backend applications. I work with MySQL and MongoDB using CRUD and MVC
+            architecture, and I enjoy building <em>scalable and efficient systems</em>.
+          </p>
+          <p class="profile-edu">
+            B.Tech, Artificial Intelligence &amp; Data Science (2023 - 2027)<br>
+            Seshadri Rao Gudlavalleru Engineering College
+          </p>
+          <div class="profile-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section id="skills" class="skills-section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card skill-backend">
+          <h3 class="skill-name">Backend</h3>
+          <p class="skill-detail">Node.js, Express.js, FastAPI, PHP, Spring Boot</p>
+        </div>
+        <div class="skill-card skill-api">
+          <h3 class="skill-name">REST APIs</h3>
+          <p class="skill-detail">CRUD, MVC architecture, Postman testing</p>
+        </div>
+        <div class="skill-card skill-db">
+          <h3 class="skill-name">Databases</h3>
+          <p class="skill-detail">PostgreSQL, MySQL, MongoDB</p>
+        </div>
+        <div class="skill-card skill-java">
+          <h3 class="skill-name">Programming</h3>
+          <p class="skill-detail">Java</p>
+        </div>
+        <div class="skill-card skill-system">
+          <h3 class="skill-name">System Design</h3>
+          <p class="skill-detail">Rate limiting, load balancing, API gateway, caching, microservices</p>
+        </div>
+        <div class="skill-card skill-data">
+          <h3 class="skill-name">Data Visualization</h3>
+          <p class="skill-detail">Power BI, Orange</p>
+        </div>
+      </div>
+
+      <!-- horizontally scrolling tools strip (overflow-x) -->
+      <div class="tools-strip">
+        <span class="tool-tag">Cursor</span>
+        <span class="tool-tag">Postman</span>
+        <span class="tool-tag">Node.js</span>
+        <span class="tool-tag">Express.js</span>
+        <span class="tool-tag">FastAPI</span>
+        <span class="tool-tag">Spring Boot</span>
+        <span class="tool-tag">MySQL</span>
+        <span class="tool-tag">MongoDB</span>
+        <span class="tool-tag">PostgreSQL</span>
+        <span class="tool-tag">Power BI</span>
+        <span class="tool-tag">Java</span>
+        <span class="tool-tag">PHP</span>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="projects-section">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-container">
+
+        <article class="project-card">
+          <span class="project-badge">2025 - 2026</span>
+          <h3 class="project-title">D2I Thinkphile</h3>
+          <p class="project-stack">Spring Boot | MySQL | HTML | CSS | JavaScript</p>
+          <p class="project-desc">
+            Scalable RESTful APIs in Spring Boot to manage student submissions, workflows and evaluation.
+            Designed MySQL schemas and built backend modules for user management and submission tracking,
+            improving efficiency through automation.
+          </p>
+          <a href="#contact" class="btn btn-primary btn-small">Learn More</a>
+        </article>
+
+        <article class="project-card">
+          <span class="project-badge">2026 - Present</span>
+          <h3 class="project-title">Aquynex - Smart Aquaculture</h3>
+          <p class="project-stack">IoT Sensors | Embedded Systems</p>
+          <p class="project-desc">
+            IoT monitoring system tracking dissolved oxygen levels in real time, with automated control
+            logic that switches on aeration when oxygen drops below a threshold, plus continuous
+            monitoring and alerts.
+          </p>
+          <a href="#contact" class="btn btn-primary btn-small">Learn More</a>
+        </article>
+
+        <article class="project-card">
+          <span class="project-badge">Feb - Apr 2026</span>
+          <h3 class="project-title">T-Home Fintech Internship</h3>
+          <p class="project-stack">Node.js | Express.js | FastAPI</p>
+          <p class="project-desc">
+            Backend Developer Intern: built APIs for application functionality and data processing,
+            improved API performance through debugging and optimization, and collaborated on
+            reliable feature delivery.
+          </p>
+          <a href="#contact" class="btn btn-primary btn-small">Learn More</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 5. ACHIEVEMENTS -->
+    <section id="achievements" class="achievements-section">
+      <h2 class="section-title">Achievements</h2>
+      <div class="achievements-box">
+        <div class="achievement achievement-one">
+          <h3 class="achievement-title">Backend Developer Intern</h3>
+          <p class="achievement-text">Completed an internship at T-Home Fintech (Feb - Apr 2026), delivering production backend APIs.</p>
+        </div>
+        <div class="achievement achievement-two">
+          <h3 class="achievement-title">Core Member, Aquynex</h3>
+          <p class="achievement-text">Building an IoT-based smart aquaculture solution with automated dissolved-oxygen control.</p>
+        </div>
+        <div class="achievement achievement-three">
+          <h3 class="achievement-title">Full Backend Delivery</h3>
+          <p class="achievement-text">Built the D2I Thinkphile backend with Spring Boot REST APIs and MySQL for submission workflows.</p>
+        </div>
+        <div class="achievement achievement-four">
+          <h3 class="achievement-title">System Design Foundations</h3>
+          <p class="achievement-text">Studied rate limiting, load balancing, API gateways, caching and microservices architecture.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="contact-section">
+      <h2 class="section-title contact-title">Get In Touch</h2>
+      <div class="contact-container">
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:nivasarimilli123@gmail.com" class="contact-link">nivasarimilli123@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Phone</span>
+          <a href="tel:+919701212887" class="contact-link">+91-9701212887</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Social</span>
+          <span class="contact-social">
+            <a href="https://www.linkedin.com/" class="social-link" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/" class="social-link" target="_blank" rel="noopener">GitHub</a>
+          </span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-text">&copy; 2026 Nivas Arimilli. All rights reserved.</p>
+  </footer>
+
+  <a href="#profile" class="back-to-top" aria-label="Back to top">&uarr;</a>
+
+</body>
+</html>
