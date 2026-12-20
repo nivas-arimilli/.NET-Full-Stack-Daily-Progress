@@ -1,0 +1,6 @@
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Router, RouterLink } from '@angular/router';
+import { AuthService } from '../services/auth.service';
+@Component({selector:'app-header',standalone:true,imports:[CommonModule,RouterLink],template:`<nav class="navbar navbar-expand-lg navbar-dark"><div class="container"><a class="navbar-brand brand" routerLink="/">People<span class="text-info">Desk</span></a><div class="d-flex align-items-center gap-3"><ng-container *ngIf="auth.getUser() as user"><a *ngIf="user.role === 'ADMIN'" class="nav-link text-white" routerLink="/admin/dashboard">Dashboard</a><a *ngIf="user.role === 'ADMIN'" class="nav-link text-white" routerLink="/admin/employees">Employees</a><a *ngIf="user.role === 'EMPLOYEE'" class="nav-link text-white" routerLink="/employee/dashboard">My Dashboard</a><span class="text-white-50 small d-none d-md-inline">{{user.name}}</span><button class="btn btn-sm btn-outline-light" (click)="logout()">Logout</button></ng-container><a *ngIf="!auth.isLoggedIn()" class="btn btn-sm btn-info" routerLink="/login">Login</a></div></div></nav>`})
+export class HeaderComponent { constructor(public auth:AuthService,private router:Router){} logout(){this.auth.logout();this.router.navigate(['/login']);} }
