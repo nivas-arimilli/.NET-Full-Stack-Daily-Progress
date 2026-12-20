@@ -1,0 +1,4 @@
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+@Component({selector:'app-home',standalone:true,imports:[RouterLink],template:`<section class="hero"><div><span class="eyebrow">STUDENT MANAGEMENT PORTAL</span><h1>Welcome to your <span>Student Hub.</span></h1><p>Explore student profiles, discover departments and view student information through a simple Angular application.</p><a routerLink="/students" class="button">Explore Students →</a></div><div class="art"><div class="orb"></div><strong>S<span>+</span></strong><small>Learn · Connect · Grow</small></div></section><section class="stats"><div><b>06</b><span>Sample Students</span></div><div><b>03</b><span>Departments</span></div><div><b>100%</b><span>Component Based</span></div></section>`,styleUrl:'./home.component.css'})
+export class HomeComponent {}

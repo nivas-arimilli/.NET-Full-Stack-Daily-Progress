@@ -1,0 +1,1 @@
+export interface Student { id:number; name:string; rollNumber:string; department:string; year:string; email:string; image:string; description:string; }
